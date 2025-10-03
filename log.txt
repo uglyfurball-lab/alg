@@ -1,0 +1,12 @@
+$ git log
+commit 4457d17514af4950d5b946490e7c3c4e008fba72 (HEAD -> master)
+Author: svyatenko <uglyfurball@gmail.com>
+Date:   Fri Oct 3 14:31:17 2025 +0300
+
+    diff
+
+commit a26e3abc8db72517ee6f1cc57251a46df427acfe
+Author: svyatenko <uglyfurball@gmail.com>
+Date:   Fri Oct 3 14:29:14 2025 +0300
+
+    README
