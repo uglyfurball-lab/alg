@@ -1,0 +1,11 @@
+$ git diff
+diff --git a/README.md b/README.md
+index 2f08e87..071c2f7 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,2 @@
+-opisanie proecta
+\ No newline at end of file
++opisanie proecta
++izmenenie
+\ No newline at end of file
