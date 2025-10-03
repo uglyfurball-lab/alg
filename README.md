@@ -1,0 +1,1 @@
+opisanie proecta
